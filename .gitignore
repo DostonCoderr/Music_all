@@ -1,0 +1,17 @@
+# Python tomonidan yaratilgan vaqtinchalik fayllar
+__pycache__/
+*.pyc
+
+# Virtual muhit (agar sizda mavjud bo'lsa)
+venv/
+env/
+
+# Bizning maxfiy kalitlarimiz va cookies
+*.txt           # Agar boshqa txt fayllar kerak bo'lmasa
+www.youtube.com_cookies.txt  # Maxfiy YouTube cookies fayli
+.cache                       # Spotify API tomonidan yaratilgan cache
+.env                         # Agar kalitlarni keyinchalik alohida env faylga qo'ysak
+
+# Katta hajmli va yuklab olingan fayllar/papka
+temp_downloads/              # Vaqtinchalik yuklash papkasi
+Yuklab_olingan_Qoshiqlar/    # Doimiy yuklash papkasi
